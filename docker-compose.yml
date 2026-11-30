@@ -1,0 +1,9 @@
+services:
+  yojna-sathi:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: "3000"
+      DEFAULT_LANG: ${DEFAULT_LANG:-hi}
+    restart: unless-stopped

@@ -1,0 +1,23 @@
+:root{--bg:#FBF6EC;--ink:#1d1b16;--acc:#D9631E;--green:#1d7a4c;--amber:#f2c14e;--line:#e2d8c3}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:22px/1.45 system-ui,"Noto Sans Devanagari","Mangal",sans-serif}
+header{display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--ink);color:#fff}
+h1{margin:0;font-size:24px;flex:1}h1 small{font-size:14px;opacity:.7;margin-left:6px}
+.sample{font-size:13px;background:var(--amber);color:var(--ink);padding:2px 8px;border-radius:8px}
+button{font:inherit;border:2px solid var(--ink);background:#fff;border-radius:14px;padding:10px 16px;min-height:56px;cursor:pointer}
+header button{min-height:40px;font-size:16px}
+main{max-width:620px;margin:0 auto;padding:18px 16px 40px;text-align:center}
+#say{font-size:26px;font-weight:600;min-height:90px;margin:6px 0}#heard{color:#6b665a;font-size:18px;min-height:26px;margin:0}
+#hint{color:#a33;font-size:17px;margin:0}
+#mic{width:128px;height:128px;border-radius:50%;background:var(--acc);border:6px solid #fff;box-shadow:0 0 0 3px var(--acc);margin:10px 0 4px;position:relative}
+#mic::after{content:"🎤";font-size:52px}#mic.on{animation:p 1s infinite}@keyframes p{50%{box-shadow:0 0 0 18px #d9631e55}}
+#micl{font-size:18px;color:#6b665a;margin-bottom:12px}
+#cards{display:grid;gap:12px;text-align:left}.card{display:grid;gap:6px;text-align:left;border-color:var(--line);padding:14px}.card.on{border-color:var(--acc);background:#fff4e8}
+.badge{justify-self:start;font-size:17px;padding:2px 10px;border-radius:999px}.badge.free{background:var(--green);color:#fff}.badge.unknown{background:var(--amber)}
+.card small{color:#6b665a;font-size:16px}
+#docs{list-style:none;padding:0;text-align:left}#docs li{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;margin:6px 0;background:#fff;border-radius:12px;border-left:8px solid var(--line)}
+#docs li.y{border-color:var(--green)}#docs li.n{border-color:#c0392b}#docs img{height:40px;border-radius:6px}
+.clerk{background:var(--ink);color:#fff;border-radius:16px;padding:14px;text-align:left;margin:12px 0}.clerk small{opacity:.7}.clerk p{margin:6px 0 10px}
+#steps ol{text-align:left;padding-left:26px;font-size:20px}
+nav{display:flex;gap:10px;justify-content:center;margin-top:18px}
+#cam{position:fixed;inset:0;background:#000;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+#cam[hidden]{display:none}#vid{width:100%;max-height:70vh;object-fit:cover}#cam div{display:flex;gap:12px}
